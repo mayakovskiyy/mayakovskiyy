@@ -7,7 +7,7 @@
 my name is steelberg (AKA mayakovskiyy, maya). <br>
 minor<br>
 he/any prns. gay. <br>
-i speak russian (native) and english (b2). also i'm learning slovak.<br>
+speak russian (native) and english (b2).<br>
 platform engineering. <br>
 working on... oh, just check my activity bar.<br>
 
