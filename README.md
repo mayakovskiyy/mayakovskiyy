@@ -25,6 +25,7 @@ gpu: rtx 3060 12 gb<br>
 ram: 32gb ddr4<br>
 rom: 1tb ssd<br>
 os: fedora<br>
+going to update soon, yayy. <br>
 <br>
 laptop:<br>
 macbook air 13<br>
